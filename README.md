@@ -9,7 +9,7 @@
 <!-- 🔗 Update these links with your own social media and contact information -->
 <p align="center">
   <a href="https://www.linkedin.com/in/rutika-m-268aba131/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://medium.com/@rutikamendhe"><img src="https://github.com/Medium/medium-logos/blob/master/02_Wordmark/01_Black/JPG/CMYK/Medium-Wordmark-Black-CMYK%401x.jpg"></a>
+  <a href="https://medium.com/@rutikamendhe"><img src="https://img.shields.io/badge/Medium-%20?style=flat&logo=medium&logoColor=black"></a>
   <a href="mailto:ruti.rm14@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
 </p>
 
